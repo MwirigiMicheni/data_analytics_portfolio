@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+<title>E-commerce Data Engineering and Analytics Pipeline | Brett Mwirigi</title>
+
+<meta name="description" content="An end-to-end e-commerce data engineering and analytics project implementing a Databricks Medallion architecture, data transformation, dimensional modelling, and business intelligence reporting.">
+
+    <!-- Shared stylesheet -->
+    <link rel="stylesheet" href="portfolio.css">
+
+    <!-- Shared JavaScript -->
+    <script src="portfolio.js" defer></script>
+</head>
+
+<body>
+
+    <div id="top"></div>
+
+    <!-- Project Navigation -->
+    <header class="project-header">
+
+        <a class="project-name" href="index.html">
+            Brett Mwirigi
+        </a>
+
+        <a class="project-back-link" href="index.html#projects">
+            ← Back to projects
+        </a>
+
+    </header>
+
+
+    <main>
+
+        <!-- Project Introduction -->
+        <section class="project-intro section">
+
+            <p class="eyebrow">PROJECT WALKTHROUGH</p>
+
+            <h1>E-commerce Data Engineering and Analytics Pipeline</h1>
+
+            <p class="project-intro-description">
+                An end-to-end data engineering project implementing
+                a Medallion architecture in Databricks to ingest,
+                transform, and model e-commerce data for analytical
+                reporting and business intelligence.
+            </p>
+
+        </section>
+
+
+        <!-- Presentation Carousel -->
+        <section class="presentation section"
+                 aria-label="Project presentation">
+
+            <div class="carousel"
+                 data-carousel>
+
+                <!-- Slides -->
+                <div class="carousel-slides">
+
+                    <!-- 01: Title slide -->
+                    <div class="carousel-slide is-active">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide1.PNG?raw=true"
+                            alt="Presentation deck title slide"
+                        >
+                    </div>
+                    
+                    <!-- 02: High-level pipeline architecture -->
+                    <div class="carousel-slide">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide2.PNG?raw=true"
+                            alt="High-level architecture of the Databricks e-commerce data pipeline"
+                        >
+                    </div>
+
+                    <!-- 03: Medallion architecture and data flow -->
+                    <div class="carousel-slide">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide3.PNG?raw=true"
+                            alt="Data flow through the Bronze, Silver, and Gold layers"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <!-- 04: Unity Catalog structure -->
+                    <div class="carousel-slide">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide4.PNG?raw=true"
+                            alt="Unity Catalog structure showing the e-commerce catalog and schemas"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <!-- 05: Bronze and Silver processing -->
+                    <div class="carousel-slide">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide5.PNG?raw=true"
+                            alt="Bronze and Silver layer data ingestion and transformation"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <!-- 06: Gold-layer dimensional modelling -->
+                    <div class="carousel-slide">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide6.PNG?raw=true"
+                            alt="Gold layer dimensional modelling and analytical data structures"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <!-- 07: Databricks Jobs and workflow orchestration -->
+                    <div class="carousel-slide">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide7.PNG?raw=true"
+                            alt="Databricks Jobs and workflow orchestration"
+                            loading="lazy"
+                        >
+                    </div>
+
+                    <!-- 08: Databricks sales dashboard -->
+                    <div class="carousel-slide">
+                        <img
+                            src="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/blob/main/images/presentation_deck/Slide8.PNG?raw=true"
+                            alt="E-commerce sales dashboard developed in Databricks"
+                            loading="lazy"
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- Carousel Controls -->
+                <div class="carousel-controls">
+
+                    <button
+                        class="carousel-control"
+                        type="button"
+                        data-carousel-prev
+                        aria-label="Previous slide"
+                    >
+                        ← Previous
+                    </button>
+
+                    <button
+                        class="carousel-control"
+                        type="button"
+                        data-carousel-toggle
+                        aria-label="Pause presentation"
+                    >
+                        Pause
+                    </button>
+
+                    <button
+                        class="carousel-control"
+                        type="button"
+                        data-carousel-next
+                        aria-label="Next slide"
+                    >
+                        Next →
+                    </button>
+
+                </div>
+
+
+                <!-- Pagination -->
+                <div class="carousel-pagination">
+
+                    <div
+                        class="carousel-dots"
+                        data-carousel-dots
+                        aria-label="Presentation slides"
+                    >
+                        <!-- Dots generated automatically by JavaScript -->
+                    </div>
+
+                    <p
+                        class="carousel-counter"
+                        data-carousel-counter
+                        aria-live="polite"
+                    >
+                        01 / 08
+                    </p>
+
+                </div>
+
+
+                <!-- Autoplay Progress -->
+                <div class="carousel-progress"
+                     aria-hidden="true">
+
+                    <div
+                        class="carousel-progress-bar"
+                        data-carousel-progress
+                    ></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Overview -->
+        <section class="project-overview section">
+
+            <div class="project-section-heading">
+
+                <p class="eyebrow">PROJECT OVERVIEW</p>
+
+                <h2>From raw e-commerce data to analytical reporting</h2>
+
+            </div>
+
+
+            <div class="project-overview-content">
+
+                <p>
+                    This project implemented an end-to-end e-commerce
+                    data pipeline in Databricks, processing six source
+                    datasets through a Medallion architecture. The
+                    pipeline organizes data into Bronze, Silver, and
+                    Gold layers, establishing a structured foundation
+                    for downstream analytics.
+                </p>
+
+                <p>
+                    Using PySpark, I implemented schema-defined data
+                    ingestion, data cleaning, standardization, and
+                    enrichment, with processed datasets persisted as
+                    Delta tables under Unity Catalog. The Gold layer
+                    introduces a fact-and-dimension data model,
+                    calculated financial measures, and a denormalized
+                    SQL view combining transaction, product, and
+                    calendar attributes for analytical consumption.
+                </p>
+
+                <p>
+                    Workflow execution is coordinated through
+                    Databricks Jobs, with separate dimension and fact
+                    processing workflows and a higher-level job for
+                    orchestration. The resulting analytical datasets
+                    support a sales dashboard developed within
+                    Databricks.
+                </p>
+
+                <a
+                        class="text-link"
+                        href="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline/tree/main/images/dashboard"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View dashboard
+                        <span aria-hidden="true">↗</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- Tools and Techniques -->
+        <section class="project-tools section">
+
+            <div class="project-section-heading">
+
+                <p class="eyebrow">PROJECT WORKFLOW</p>
+
+                <h2>Tools and techniques</h2>
+
+            </div>
+
+
+            <div class="project-tools-content">
+
+                <div class="project-tool-item">
+                    <h3>Databricks</h3>
+                    <p>Unified data engineering and analytics environment</p>
+                </div>
+
+                <div class="project-tool-item">
+                    <h3>Apache Spark &amp; PySpark</h3>
+                    <p>Distributed data ingestion and transformation</p>
+                </div>
+
+                <div class="project-tool-item">
+                    <h3>Spark SQL</h3>
+                    <p>SQL-based transformations and analytical views</p>
+                </div>
+
+                <div class="project-tool-item">
+                    <h3>Delta Lake</h3>
+                    <p>Structured storage of processed datasets</p>
+                </div>
+
+                <div class="project-tool-item">
+                    <h3>Unity Catalog</h3>
+                    <p>Catalog, schema, and data asset organization</p>
+                </div>
+
+                <div class="project-tool-item">
+                    <h3>Databricks Jobs</h3>
+                    <p>Workflow orchestration and scheduled execution</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Project Repository -->
+        <section class="project-repository section">
+
+            <p class="eyebrow">EXPLORE THE PROJECT</p>
+
+            <h2>Interested in the details?</h2>
+
+            <p class="project-repository-description">
+                Explore the complete project repository,
+                including the Databricks notebooks, pipeline
+                documentation, architecture diagrams, and
+                dashboard materials.
+            </p>
+
+            <a
+                class="text-link"
+                href="https://github.com/MwirigiMicheni/an-ecommerce-data-engineering-and-analytics-pipeline"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                View project on GitHub
+                <span aria-hidden="true">↗</span>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <p>
+            © <span id="current-year"></span> Brett Mwirigi
+        </p>
+
+        <a href="#top">
+            Back to top ↑
+        </a>
+
+    </footer>
+
+</body>
+
+</html>
